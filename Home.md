@@ -6,6 +6,10 @@ This project is tracking my progress with a Breakout clone that I'm using to lea
 
 I hope you enjoy the project and even maybe find it helpful.
 
+---
 
+![](https://dl.dropboxusercontent.com/u/456083/Paddle/Menu.png)
+
+![](https://dl.dropboxusercontent.com/u/456083/Paddle/Level%201.png)
 
 
