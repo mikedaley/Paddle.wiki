@@ -6,6 +6,10 @@ This project is tracking my progress with a Breakout clone that I'm using to lea
 
 I hope you enjoy the project and even maybe find it helpful.
 
+Code editor: [Sublime Text 2](http://www.sublimetext.com) 
+Assembler: [Pasmo](http://pasmo.speccy.org/#docu)
+Emulator: [Fuse](http://fuse-emulator.sourceforge.net) & [ZXSP](http://zxsp.blogspot.co.uk/p/about-zxsp.html)
+
 ---
 
 ![](https://dl.dropboxusercontent.com/u/456083/Paddle/Menu.png)
