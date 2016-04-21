@@ -1,5 +1,11 @@
 Welcome to the Paddle wiki!
 
-Somewhere to place images and further information about the Paddle project :o)
+Paddle is a Z80 Assembly project that I'm using to re-learn/lean Z80 on the Sinclair ZX Spectrum. This was the first computer I ever owned and is responsible for getting me hooked on computers and technology, like so many other teens in the 80's.
+
+This project is tracking my progress with a Breakout clone that I'm using to learn all of the key items that are needed when writing a game for the ZX Spectrum e.g. Sprite Drawing, Sound, Collision Detection etc.
+
+I hope you enjoy the project and even maybe find it helpful.
+
+
 
 
