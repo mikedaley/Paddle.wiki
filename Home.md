@@ -6,7 +6,7 @@ This project is tracking my progress with a Breakout clone that I'm using to lea
 
 I hope you enjoy the project and even maybe find it helpful.
 
-Code editor: [Sublime Text 2](http://www.sublimetext.com) & [ASM Plugin](https://github.com/psbhlw/sublime-text-z80asm/tree/master/z80asm) 
+Code editor: [Sublime Text 3](http://www.sublimetext.com) & [ASM Plugin](https://github.com/psbhlw/sublime-text-z80asm/tree/master/z80asm) 
 
 Assembler: [Pasmo](http://pasmo.speccy.org/#docu)
 
