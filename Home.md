@@ -18,4 +18,4 @@ Emulator: [Fuse](http://fuse-emulator.sourceforge.net) & [ZXSP](http://zxsp.blog
 
 ![](https://dl.dropboxusercontent.com/u/456083/Paddle/Level%201.png)
 
-[Level 2](https://dl.dropboxusercontent.com/u/456083/Level%202.png)
+![](https://dl.dropboxusercontent.com/u/456083/Level%202.png)
